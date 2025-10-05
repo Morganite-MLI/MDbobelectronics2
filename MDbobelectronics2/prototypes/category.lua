@@ -17,7 +17,7 @@ data:extend(
     name = "bob-intermediate-products",
     order = "c-i",
     inventory_order = "a-c",
-    icon = "__MDbobelectronics__/graphics/icons/technology/intermediates.png",
+    icon = "__MDbobelectronics2__/graphics/icons/technology/intermediates.png",
     icon_size = 64,
   },
   

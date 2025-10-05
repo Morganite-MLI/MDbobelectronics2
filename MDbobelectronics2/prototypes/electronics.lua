@@ -4,7 +4,7 @@ if data.raw.item["tin-plate"] then
     {
       type = "item",
       name = "tinned-copper-cable",
-      icon = "__MDbobelectronics__/graphics/icons/tinned-copper-cable.png",
+      icon = "__MDbobelectronics2__/graphics/icons/tinned-copper-cable.png",
       icon_size = 32,
       subgroup = "bob-electronic-components",
       order = "0-a1[tinned-copper-cable]",
@@ -34,7 +34,7 @@ data:extend(
   {
     type = "item",
     name = "insulated-cable",
-    icon = "__MDbobelectronics__/graphics/icons/insulated-cable.png",
+    icon = "__MDbobelectronics2__/graphics/icons/insulated-cable.png",
     icon_size = 32,
     subgroup = "bob-electronic-components",
     order = "0-a2[insulated-cable]",
@@ -64,7 +64,7 @@ if data.raw.item["gold-plate"] then
     {
       type = "item",
       name = "gilded-copper-cable",
-      icon = "__MDbobelectronics__/graphics/icons/gilded-copper-cable.png",
+      icon = "__MDbobelectronics2__/graphics/icons/gilded-copper-cable.png",
       icon_size = 32,
       subgroup = "bob-electronic-components",
       order = "0-a3[gilded-copper-cable]",
@@ -95,7 +95,7 @@ if data.raw.item["solder-alloy"] then
     {
       type = "item",
       name = "solder",
-      icon = "__MDbobelectronics__/graphics/icons/solder.png",
+      icon = "__MDbobelectronics2__/graphics/icons/solder.png",
       icon_size = 32,
       subgroup = "bob-electronic-components",
       order = "0-a4[solder]",
@@ -127,7 +127,7 @@ data:extend(
   {
     type = "item",
     name = "basic-electronic-components",
-    icon = "__MDbobelectronics__/graphics/icons/basic-electronic-components.png",
+    icon = "__MDbobelectronics2__/graphics/icons/basic-electronic-components.png",
     icon_size = 128,
     subgroup = "bob-electronic-components",
     order = "0-b1[basic-electronic-components]",
@@ -157,7 +157,7 @@ data:extend(
   {
     type = "item",
     name = "BOBMD-electronic-components",
-    icon = "__MDbobelectronics__/graphics/icons/electronic-components.png",
+    icon = "__MDbobelectronics2__/graphics/icons/electronic-components.png",
     icon_size = 128,
     subgroup = "bob-electronic-components",
     order = "0-b2[electronic-components]",
@@ -187,7 +187,7 @@ data:extend(
   {
     type = "item",
     name = "intergrated-electronics",
-    icon = "__MDbobelectronics__/graphics/icons/integrated-electronics.png",
+    icon = "__MDbobelectronics2__/graphics/icons/integrated-electronics.png",
     icon_size = 128,
     subgroup = "bob-electronic-components",
     order = "0-b3[integrated-electronics]",
@@ -218,7 +218,7 @@ data:extend(
   {
     type = "item",
     name = "processing-electronics",
-    icon = "__MDbobelectronics__/graphics/icons/cpu.png",
+    icon = "__MDbobelectronics2__/graphics/icons/cpu.png",
     icon_size = 128,
     subgroup = "bob-electronic-components",
     order = "0-b4[cpu]",
@@ -248,7 +248,7 @@ data:extend(
   {
     type = "item",
     name = "phenolic-board",
-    icon = "__MDbobelectronics__/graphics/icons/phenolic-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/phenolic-board.png",
     icon_size = 128,
     subgroup = "bob-boards",
     order = "c-a2[phenolic-board]",
@@ -276,7 +276,7 @@ data:extend(
   {
     type = "item",
     name = "fibreglass-board",
-    icon = "__MDbobelectronics__/graphics/icons/fibreglass-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/fibreglass-board.png",
     icon_size = 128,
     subgroup = "bob-boards",
     order = "c-a3[fibreglass-board]",
@@ -304,7 +304,7 @@ data:extend(
   {
     type = "item",
     name = "basic-circuit-board",
-    icon = "__MDbobelectronics__/graphics/icons/basic-circuit-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/basic-circuit-board.png",
     icon_size = 128,
     subgroup = "bob-boards",
     order = "c-b1[basic-circuit-board]",
@@ -333,7 +333,7 @@ data:extend(
   {
     type = "item",
     name = "circuit-board",
-    icon = "__MDbobelectronics__/graphics/icons/circuit-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/circuit-board.png",
     icon_size = 128,
     subgroup = "bob-boards",
     order = "c-b2[circuit-board]",
@@ -364,7 +364,7 @@ data:extend(
   {
     type = "item",
     name = "superior-circuit-board",
-    icon = "__MDbobelectronics__/graphics/icons/superior-circuit-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/superior-circuit-board.png",
     icon_size = 128,
     subgroup = "bob-boards",
 	order = "c-b2[superior-circuit-board]",
@@ -395,7 +395,7 @@ data:extend(
   {
     type = "item",
     name = "multi-layer-circuit-board",
-    icon = "__MDbobelectronics__/graphics/icons/multi-layer-circuit-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/multi-layer-circuit-board.png",
     icon_size = 128,
     subgroup = "bob-boards",
     order = "c-b3[multi-layer-circuit-board]",
@@ -427,7 +427,7 @@ data:extend(
   {
     type = "item",
     name = "electronic-circuit",
-    icon = "__MDbobelectronics__/graphics/icons/basic-electronic-circuit-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/basic-electronic-circuit-board.png",
     icon_size = 128,
     subgroup = "bob-electronic-boards",
     order = "c-c1[basic-electronic-circuit-board]",
@@ -457,7 +457,7 @@ data:extend(
   {
     type = "item",
     name = "advanced-circuit",
-    icon = "__MDbobelectronics__/graphics/icons/electronic-circuit-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/electronic-circuit-board.png",
     icon_size = 128,
     subgroup = "bob-electronic-boards",
     order = "c-c2[electronic-circuit-board]",
@@ -488,7 +488,7 @@ data:extend(
   {
     type = "item",
     name = "processing-unit",
-    icon = "__MDbobelectronics__/graphics/icons/electronic-logic-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/electronic-logic-board.png",
     icon_size = 128,
     subgroup = "bob-electronic-boards",
     order = "c-c3[electronic-logic-board]",
@@ -520,7 +520,7 @@ data:extend(
   {
     type = "item",
     name = "advanced-processing-unit",
-    icon = "__MDbobelectronics__/graphics/icons/electronic-processing-board.png",
+    icon = "__MDbobelectronics2__/graphics/icons/electronic-processing-board.png",
     icon_size = 128,
     subgroup = "bob-electronic-boards",
     order = "c-c4[electronic-processing-board]",

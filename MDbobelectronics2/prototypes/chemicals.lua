@@ -3,7 +3,7 @@ data:extend(
   {
     type = "fluid",
     name = "ferric-chloride-solution",
-    icon = "__MDbobelectronics__/graphics/icons/ferric-chloride-solution.png",
+    icon = "__MDbobelectronics2__/graphics/icons/ferric-chloride-solution.png",
     icon_size = 32,
     default_temperature = 25,
     heat_capacity = "1kJ",
@@ -18,7 +18,7 @@ data:extend(
   {
     type = "recipe",
     name = "ferric-chloride-solution",
-    icon = "__MDbobelectronics__/graphics/icons/ferric-chloride-solution.png",
+    icon = "__MDbobelectronics2__/graphics/icons/ferric-chloride-solution.png",
     icon_size = 32,
     subgroup = "bob-resource-chemical",
     order = "x[fluid-chemistry]-a[ferric-chloride-solution]",

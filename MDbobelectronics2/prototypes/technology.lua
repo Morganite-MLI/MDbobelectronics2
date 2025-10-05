@@ -3,7 +3,7 @@ data:extend(
   {
     type = "technology",
     name = "advanced-electronics-3",
-    icon = "__MDbobelectronics__/graphics/icons/technology/advanced-electronics-3.png",
+    icon = "__MDbobelectronics2__/graphics/icons/technology/advanced-electronics-3.png",
     icon_size = 128,
     prerequisites =
     {
