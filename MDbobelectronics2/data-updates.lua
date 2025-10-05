@@ -3,7 +3,9 @@ require("prototypes.technology-updates")
 require("prototypes.productivity-limitations")
 
 data.raw.recipe["copper-cable"].category = "electronics"
-data.raw.recipe["rocket-control-unit"].category = "electronics"
+if data.raw.technology["rocket-control-unit"] then
+  data.raw.recipe["rocket-control-unit"].category = "electronics"
+end
 
 if data.raw["recipe-category"]["chemical-furnace"] then
   if data.raw.recipe["carbon"] then
