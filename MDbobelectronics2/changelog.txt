@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 4.0.2
+Date: 07.10.2025
+  Changes:
+    - Changed Rocket Control Unit to be conditional (by Kejser Kagespiser)
+  Bug Fixes:
+    - Fix ingredient of bob-resin-wood
+---------------------------------------------------------------------------------------------------
 Version: 4.0.1
 Date: 05.10.2025
   Bug Fixes:
