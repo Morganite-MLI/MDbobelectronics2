@@ -16,8 +16,8 @@ for i, recipe in pairs(data.raw.recipe) do
 end
 
 
-if data.raw.fluid["hydrogen-chloride"] then
-  bobmods.lib.recipe.replace_ingredient("ferric-chloride-solution", "water", "hydrogen-chloride")
+if data.raw.fluid["kr-hydrogen-chloride"] then
+  bobmods.lib.recipe.replace_ingredient("ferric-chloride-solution", "water", "kr-hydrogen-chloride")
 end
 
 if data.raw.item["tinned-copper-cable"] then
