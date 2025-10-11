@@ -78,7 +78,7 @@ data:extend(
 
 
 if not data.raw.item["silicon-wafer"] then
-  if data.raw.item["silicon"] or data.raw.item["silicon-plate"] then
+  if data.raw.item["kr-silicon"] or data.raw.item["silicon"] or data.raw.item["silicon-plate"] then
     data:extend(
     {
       {
@@ -106,7 +106,9 @@ if not data.raw.item["silicon-wafer"] then
     }
     )
 
-    if data.raw.item["silicon"] then
+    if data.raw.item["kr-silicon"] then
+      table.insert(data.raw.recipe["silicon-wafer"].ingredients ,{type="item", name="kr-silicon", amount=1})
+    elseif data.raw.item["silicon"] then
       table.insert(data.raw.recipe["silicon-wafer"].ingredients ,{type="item", name="silicon", amount=1})
     else
       table.insert(data.raw.recipe["silicon-wafer"].ingredients ,{type="item", name="silicon-plate", amount=1})
