@@ -66,8 +66,8 @@ if data.raw.item["silicon-nitride"] then
   bobmods.lib.recipe.replace_ingredient("processing-electronics", "plastic-bar", "silicon-nitride")
 end
 
-if data.raw.item["glass"] then
-  bobmods.lib.recipe.add_ingredient("fibreglass-board", {type="item", name="glass", amount=1})
+if data.raw.item[mods["Krastorio2"] and "kr-glass" or "glass"] then
+  bobmods.lib.recipe.add_ingredient("fibreglass-board", {type="item", name=mods["Krastorio2"] and "kr-glass" or "glass", amount=1})
 else
   bobmods.lib.recipe.add_ingredient("fibreglass-board", {type="item", name="plastic-bar", amount=1})
 end
