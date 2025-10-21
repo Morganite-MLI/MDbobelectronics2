@@ -20,7 +20,7 @@ end
 
 
 --insulated-cable
-if mods["bzsilicon"] then
+if mods["bzsilicon2"] then
 	bobmods.lib.recipe.add_ingredient("optical-fiber", {type="item", name="insulated-cable", amount=1})
 	
 	--seems that new version of bzsilicon adds this ingredient which interfears

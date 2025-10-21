@@ -13,9 +13,9 @@
     "? space-exploration >= 0.7.34",
     "? space-exploration-postprocess >= 0.7.4",
     "? aai-industry >= 0.6.13",
-    "? bzsilicon >= 2.0.18",
-    "? bzlead >= 2.0.28",
-    "? bztitanium >= 2.0.26",
+    "? bzsilicon2 >= 2.0.19",
+    "? bzlead2 >= 2.0.29",
+    "? bztitanium2 >= 2.0.27",
     "? Krastorio2 >= 2.0.8",
     "! bobelectronics",
     "! space-age"
