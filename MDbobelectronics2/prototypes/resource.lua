@@ -107,7 +107,7 @@ if data.raw.item["tin-plate"] then
       name = "solder-alloy",
       icon = "__MDbobelectronics2__/graphics/icons/solder-plate.png",
       icon_size = 32,
-      subgroup = "bob-alloy",
+      subgroup = "raw-resource",
       order = "c-b-h[solder]",
       stack_size = 200
     },

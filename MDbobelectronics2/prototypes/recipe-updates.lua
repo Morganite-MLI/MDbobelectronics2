@@ -95,13 +95,6 @@ else
   end
 end
 
-if data.raw.item["solder"] then
-  bobmods.lib.recipe.add_ingredient("electronic-circuit", {type="item", name="solder", amount=1})
-  bobmods.lib.recipe.add_ingredient("advanced-circuit", {type="item", name="solder", amount=1})
-  bobmods.lib.recipe.add_ingredient("processing-unit", {type="item", name="solder", amount=2})
-  bobmods.lib.recipe.add_ingredient("advanced-processing-unit", {type="item", name="solder", amount=4})
-end
-
 if mods["aai-industry"] then
 local greenrecipe2 = table.deepcopy(data.raw["recipe"]["basic-circuit-board"])
 greenrecipe2.name = "basic-circuit-board-stone"
