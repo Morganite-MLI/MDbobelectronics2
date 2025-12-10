@@ -11,6 +11,7 @@ data:extend({
   {
     type = "recipe",
     name = "bob-resin-wood",
+    localised_name = { "item-name.resin" },
     category = "crafting-machine",
     subgroup = "bob-resource-chemical",
     energy_required = 1,
@@ -23,6 +24,7 @@ data:extend({
   {
     type = "recipe",
     name = "bob-resin-oil",
+    localised_name = { "item-name.resin" },
     category = "chemistry",
     subgroup = "bob-resource-chemical",
     energy_required = 1,
