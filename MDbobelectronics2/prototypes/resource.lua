@@ -63,7 +63,8 @@ data:extend({
       { type = "item", name = "resin", amount = 1 },
     },
     results = { { type = "item", name = "rubber", amount = 1 } },
-    allow_decomposition = false
+    allow_decomposition = false,
+    localised_name = {"item-name.rubber"}
   },
 })
 
