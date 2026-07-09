@@ -1,3 +1,6 @@
+local product_productivity = settings.startup["mdbobs-electronics-productivity-mode"].value == "products"
+local component_productivity = settings.startup["mdbobs-electronics-productivity-mode"].value == "components"
+
 if data.raw.item["tin-plate"] then
   data:extend(
   {
@@ -22,7 +25,8 @@ if data.raw.item["tin-plate"] then
         {type="item", name="tin-plate", amount=1},
       },
       results = {{type="item", name="tinned-copper-cable", amount=3}},
-      allow_decomposition = false
+      allow_decomposition = false,
+      allow_productivity = component_productivity
     },
   }
   )
@@ -52,7 +56,8 @@ data:extend(
       {type="item", name="rubber", amount=1},
     },
     results = {{type="item", name="insulated-cable", amount=2}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 }
 )
@@ -82,7 +87,8 @@ if data.raw.item["gold-plate"] then
         {type="item", name="gold-plate", amount=1},
       },
       results = {{type="item", name="gilded-copper-cable", amount=3}},
-      allow_decomposition = false
+      allow_decomposition = false,
+      allow_productivity = component_productivity
     },
   }
   )
@@ -114,7 +120,8 @@ if data.raw.item["solder-alloy"] then
         {type="item", name="resin", amount=1},
       },
       results = {{type="item", name="solder", amount=8}},
-      allow_decomposition = false
+      allow_decomposition = false,
+      allow_productivity = component_productivity
     },
   }
   )
@@ -146,7 +153,8 @@ data:extend(
       {type="item", name="coal", amount=1},
     },
     results = {{type="item", name="basic-electronic-components", amount=5}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 }
 )
@@ -176,7 +184,8 @@ data:extend(
       {type="item", name="plastic-bar", amount=1},
     },
     results = {{type="item", name="BOBMD-electronic-components", amount=5}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 }
 )
@@ -207,7 +216,8 @@ data:extend(
       {type="fluid", name = "sulfuric-acid", amount = 5},
     },
     results = {{type="item", name="intergrated-electronics", amount=5}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 }
 )
@@ -238,7 +248,8 @@ data:extend(
       {type="fluid", name = "sulfuric-acid", amount = 5},
     },
     results = {{type="item", name="processing-electronics", amount=5}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 }
 )
@@ -265,7 +276,8 @@ data:extend(
       {type="item", name="wood", amount=1},
       {type="item", name="resin", amount=1},
     },
-    results = {{type="item", name="phenolic-board", amount=1}}
+    results = {{type="item", name="phenolic-board", amount=1}},
+    allow_productivity = component_productivity
   },
 }
 )
@@ -292,7 +304,8 @@ data:extend(
     {
       {type="item", name="plastic-bar", amount=1},
     },
-    results = {{type="item", name="fibreglass-board", amount=1}}
+    results = {{type="item", name="fibreglass-board", amount=1}},
+    allow_productivity = component_productivity
   },
 }
 )
@@ -353,7 +366,8 @@ data:extend(
       {type="fluid", name="ferric-chloride-solution", amount=5}
     },
     results = {{type="item", name="circuit-board", amount=1}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 }
 )
@@ -384,7 +398,8 @@ data:extend(
       {type="fluid", name="ferric-chloride-solution", amount=5}
     },
     results = {{type="item", name="superior-circuit-board", amount=1}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 }
 )
@@ -415,7 +430,8 @@ data:extend(
       {type="fluid", name="ferric-chloride-solution", amount=10}
     },
     results = {{type="item", name="multi-layer-circuit-board", amount=1}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 }
 )
@@ -446,7 +462,8 @@ data:extend(
       {type="item", name="basic-electronic-components", amount=5},
     },
     results = {{type="item", name="electronic-circuit", amount=1}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = product_productivity
   },
 }
 )
@@ -477,7 +494,8 @@ data:extend(
       {type="item", name="BOBMD-electronic-components", amount=4},
     },
     results = {{type="item", name="advanced-circuit", amount=1}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = product_productivity
   },
 }
 )
@@ -509,7 +527,8 @@ data:extend(
       {type="item", name="intergrated-electronics", amount=2},
     },
     results = {{type="item", name="processing-unit", amount=1}},
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = product_productivity
   },
 }
 )
