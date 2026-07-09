@@ -8,7 +8,7 @@ if data.raw.technology["rocket-control-unit"] then
 end
 
 if data.raw["recipe-category"]["chemical-furnace"] then
-  if data.raw.recipe["carbon"] then
+  if data.raw.recipe["carbon"] and not mods["James-Oil-Processing"] then
     data.raw.recipe["carbon"].category = "chemical-furnace"
   end
 end

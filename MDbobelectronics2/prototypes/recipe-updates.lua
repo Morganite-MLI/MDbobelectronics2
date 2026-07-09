@@ -27,7 +27,7 @@ if data.raw.item["tinned-copper-cable"] then
   bobmods.lib.recipe.replace_ingredient("intergrated-electronics", "copper-cable", "tinned-copper-cable")
 end
 
-if data.raw.item["carbon"] then
+if data.raw.item["carbon"] and not mods["James-Oil-Processing"] then
   bobmods.lib.recipe.replace_ingredient("basic-electronic-components", "coal", "carbon")
 elseif data.raw.item[mods["Krastorio2"] and "kr-coke" or "coke"] then
   bobmods.lib.recipe.replace_ingredient("basic-electronic-components", "coal", mods["Krastorio2"] and "kr-coke" or "coke")
