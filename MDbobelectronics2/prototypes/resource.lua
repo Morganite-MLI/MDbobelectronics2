@@ -1,3 +1,5 @@
+local component_productivity = settings.startup["mdbobs-electronics-productivity-mode"].value == "components"
+
 data:extend({
   {
     type = "item",
@@ -19,7 +21,8 @@ data:extend({
       { type = "item", name = "wood", amount = 1 },
     },
     results = { { type = "item", name = "resin", amount = 1 } },
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
   {
     type = "recipe",
@@ -38,7 +41,8 @@ data:extend({
       secondary = { r = 0.85, g = 0.6, b = 0.3, a = 0.000 },
       tertiary = { r = 1, g = 0.6, b = 0.0, a = 0.000 },
     },
-    allow_decomposition = false
+    allow_decomposition = false,
+    allow_productivity = component_productivity
   },
 })
 
@@ -64,6 +68,7 @@ data:extend({
     },
     results = { { type = "item", name = "rubber", amount = 1 } },
     allow_decomposition = false,
+    allow_productivity = component_productivity,
     localised_name = {"item-name.rubber"}
   },
 })
@@ -89,6 +94,7 @@ if not data.raw.item["silicon-wafer"] then
         energy_required = 5,
         ingredients = {},
         results = { { type = "item", name = "silicon-wafer", amount = 8 } },
+        allow_productivity = component_productivity
       }
     })
 
@@ -125,7 +131,8 @@ if data.raw.item["tin-plate"] then
         { type = "item", name = "copper-plate", amount = 1 },
       },
       results = { { type = "item", name = "solder-alloy", amount = 11 } },
-      allow_decomposition = false
+      allow_decomposition = false,
+      allow_productivity = component_productivity
     },
   })
   if data.raw.item["silver-plate"] then
@@ -145,7 +152,8 @@ if data.raw.item["tin-plate"] then
           { type = "item", name = "lead-plate", amount = 7 },
         },
         results = { { type = "item", name = "solder-alloy", amount = 11 } },
-        allow_decomposition = false
+        allow_decomposition = false,
+        allow_productivity = component_productivity
       },
     })
   end

@@ -1,7 +1,18 @@
 ---------------------------------------------------------------------------------------------------
+Version: 4.0.12
+Date: 9.07.2026
+  Info:
+    - Fixed the changelog formatting
+  Compatibility:
+    - Fixed a circular dependency with James' Oily Extraveganza
+  Bug Fixes:
+    - Productivity has returned
+      Two modes are available - productivity on products (for compatibility with 1.1) and productivity on components (standard for Bob's Electronics)
+---------------------------------------------------------------------------------------------------
 Version: 4.0.11
 Date: 24.05.2026
-  Thanks to Morganite for all the fixes
+  Info:
+    - Thanks to Morganite for all the fixes
   Bug Fixes:
     - Fix rubber recipe localization
 ---------------------------------------------------------------------------------------------------
