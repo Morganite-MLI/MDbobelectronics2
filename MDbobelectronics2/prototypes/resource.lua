@@ -14,7 +14,7 @@ data:extend({
     type = "recipe",
     name = "bob-resin-wood",
     localised_name = { "item-name.resin" },
-    category = "crafting-machine",
+    categories = {"crafting-machine"},
     subgroup = "bob-resource-chemical",
     energy_required = 1,
     ingredients = {
@@ -28,7 +28,7 @@ data:extend({
     type = "recipe",
     name = "bob-resin-oil",
     localised_name = { "item-name.resin" },
-    category = "chemistry",
+    categories = {"chemistry"},
     subgroup = "bob-resource-chemical",
     energy_required = 1,
     enabled = false,
@@ -61,7 +61,7 @@ data:extend({
     type = "recipe",
     name = "bob-rubber",
     subgroup = "bob-resource-chemical",
-    category = "smelting",
+    categories = {"smelting"},
     energy_required = 3.5,
     ingredients = {
       { type = "item", name = "resin", amount = 1 },
@@ -89,7 +89,7 @@ if not data.raw.item["silicon-wafer"] then
       {
         type = "recipe",
         name = "silicon-wafer",
-        category = "crafting-machine",
+        categories = {"crafting-machine"},
         enabled = false,
         energy_required = 5,
         ingredients = {},
@@ -125,7 +125,7 @@ if data.raw.item["tin-plate"] then
       name = "solder-alloy",
       energy_required = 7,
       enabled = false,
-      category = "crafting-machine",
+      categories = {"crafting-machine"},
       ingredients = {
         { type = "item", name = "tin-plate",    amount = 9 },
         { type = "item", name = "copper-plate", amount = 1 },
@@ -146,7 +146,7 @@ if data.raw.item["tin-plate"] then
         name = "solder-alloy-lead",
         energy_required = 7,
         enabled = false,
-        category = "crafting-machine",
+        categories = {"crafting-machine"},
         ingredients = {
           { type = "item", name = "tin-plate",  amount = 4 },
           { type = "item", name = "lead-plate", amount = 7 },

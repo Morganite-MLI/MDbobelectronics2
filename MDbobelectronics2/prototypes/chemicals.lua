@@ -22,7 +22,7 @@ data:extend(
     icon_size = 32,
     subgroup = "bob-resource-chemical",
     order = "x[fluid-chemistry]-a[ferric-chloride-solution]",
-    category = "chemistry",
+    categories = {"chemistry"},
     enabled = false,
     energy_required = 2.5,
     ingredients =

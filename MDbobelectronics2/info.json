@@ -1,14 +1,14 @@
 {
   "name": "MDbobelectronics2",
-  "version": "4.0.12",
-  "factorio_version": "2.0",
+  "version": "5.0.1",
+  "factorio_version": "2.1",
   "title": "Bob's Electronics SE KR for 2.0",
   "description": "(Space Exploration and Krastorio edition) Requires Bob's functions library mod.\n\nThis mod changes the way you build electronics, making the process more realistic.\nFirst you have to assemble electronic components, then combine them into circuit boards.\nOptional setting for the following: 'unlike in the base game, each tier of circuit board does NOT require the previous tier.'\nIt also adds a 4th tier of electronics used for high end machinery.\n\nAlthough it can work by itself, it is designed to function best with krastorio and space exploration.",
   "author": "Bobingabout, MdRuz, cackling fiend, Kejser Kagespiser",
   "homepage": "https://discord.gg/ufvFUJtVwk",
   "dependencies": [
-    "base >= 2.0.0",
-    "boblibrary >= 2.0.1",
+    "base >= 2.1",
+    "boblibrary >= 3.0.0",
     "? bobplates >= 2.0.3",
     "? space-exploration >= 0.7.34",
     "? space-exploration-postprocess >= 0.7.4",

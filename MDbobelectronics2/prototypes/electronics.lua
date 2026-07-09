@@ -17,7 +17,7 @@ if data.raw.item["tin-plate"] then
     {
       type = "recipe",
       name = "tinned-copper-cable",
-      category = "electronics",
+      categories = {"electronics"},
       enabled = false,
       ingredients =
       {
@@ -48,7 +48,7 @@ data:extend(
   {
     type = "recipe",
     name = "insulated-cable",
-    category = "electronics",
+    categories = {"electronics"},
     enabled = false,
     ingredients =
     {
@@ -79,7 +79,7 @@ if data.raw.item["gold-plate"] then
     {
       type = "recipe",
       name = "gilded-copper-cable",
-      category = "electronics",
+      categories = {"electronics"},
       enabled = false,
       ingredients =
       {
@@ -111,7 +111,7 @@ if data.raw.item["solder-alloy"] then
     {
       type = "recipe",
       name = "solder",
-      category = "electronics",
+      categories = {"electronics"},
       energy_required = 2,
       enabled = false,
       ingredients =
@@ -144,7 +144,7 @@ data:extend(
   {
     type = "recipe",
     name = "basic-electronic-components",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     energy_required = 2,
     enabled = false,
     ingredients =
@@ -175,7 +175,7 @@ data:extend(
   {
     type = "recipe",
     name = "BOBMD-electronic-components",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     energy_required = 3.5,
     enabled = false,
     ingredients =
@@ -206,7 +206,7 @@ data:extend(
   {
     type = "recipe",
     name = "intergrated-electronics",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     energy_required = 5,
     enabled = false,
     ingredients =
@@ -238,7 +238,7 @@ data:extend(
   {
     type = "recipe",
     name = "processing-electronics",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     energy_required = 7,
     enabled = false,
     ingredients =
@@ -269,7 +269,7 @@ data:extend(
   {
     type = "recipe",
     name = "phenolic-board",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     enabled = false,
     ingredients =
     {
@@ -298,7 +298,7 @@ data:extend(
   {
     type = "recipe",
     name = "fibreglass-board",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     enabled = false,
     ingredients =
     {
@@ -327,7 +327,7 @@ data:extend(
   {
     type = "recipe",
     name = "basic-circuit-board",
-    category = "electronics",
+    categories = {"electronics"},
     energy_required = 1,
     ingredients =
     {
@@ -356,7 +356,7 @@ data:extend(
   {
     type = "recipe",
     name = "circuit-board",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     energy_required = 5,
     enabled = false,
     ingredients =
@@ -388,7 +388,7 @@ data:extend(
   {
     type = "recipe",
     name = "superior-circuit-board",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     energy_required = 10,
     enabled = false,
     ingredients =
@@ -420,7 +420,7 @@ data:extend(
   {
     type = "recipe",
     name = "multi-layer-circuit-board",
-    category = "electronics-machine",
+    categories = {"electronics-machine"},
     energy_required = 15,
     enabled = false,
     ingredients =
@@ -453,7 +453,7 @@ data:extend(
   {
     type = "recipe",
     name = "electronic-circuit",
-    category = "electronics",
+    categories = {"electronics"},
     energy_required = 1,
     enabled = false,
     ingredients =
@@ -484,7 +484,7 @@ data:extend(
   {
     type = "recipe",
     name = "advanced-circuit",
-    category = "electronics",
+    categories = {"electronics"},
     energy_required = 5,
     enabled = false,
     ingredients =
@@ -516,7 +516,7 @@ data:extend(
   {
     type = "recipe",
     name = "processing-unit",
-    category = "electronics",
+    categories = {"electronics"},
     energy_required = 10,
     enabled = false,
     ingredients =
@@ -549,7 +549,7 @@ data:extend(
   {
     type = "recipe",
     name = "advanced-processing-unit",
-    category = "electronics",
+    categories = {"electronics"},
     energy_required = 15,
     enabled = false,
     ingredients =
